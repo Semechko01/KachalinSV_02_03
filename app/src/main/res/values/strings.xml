@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">KachalinSV_2_03</string>
+    <string name="welcome">Welcome Back</string>
+    <string name="welcome2">Fill in your email and password to continue</string>
+    <string name="email">Email Address</string>
+    <string name="email2">***********@mail.com</string>
+    <string name="password">Password</string>
+    <string name="password2">**********</string>
+    <string name="pass">Remember password</string>
+    <string name="forgot">Forgot Password?</string>
+    <string name="login">Log in</string>
+    <string name="al">Already have an account?</string>
+    <string name="al2">Sign Up</string>
+    <string name="al3">or log in using</string>
+    <string name="chat">Chats</string>
+    <string name="sera">Search for a driver</string>
+    <string name="info">Информация о контакте</string>
+    <string name="info2">Имя: </string>
+    <string name="info3">Телефон: </string>
+    <string name="info4">Информация: </string>
+</resources>
